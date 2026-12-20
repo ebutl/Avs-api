@@ -1,2 +1,0 @@
-go mod tidy
-go build -o avs_api avs_api.go
